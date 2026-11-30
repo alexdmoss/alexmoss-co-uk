@@ -27,6 +27,7 @@ function smoke() {
     _smoke_test "${DOMAIN}" "${HOST}/" 'Alex Moss. Hugo theme by' 'Footer'
     _smoke_test "${DOMAIN}" "${HOST}/posts/engineer/" 'As an engineer, I love' 'Engineer Detail'
     _smoke_test "${DOMAIN}" "${HOST}/posts/architect/" 'As an architect, I have' 'Architect Detail'
+    _smoke_test "${DOMAIN}" "${HOST}/" 'href="https://alexmoss.co.uk/css/style.min.css"' 'Asset URLs'
     _smoke_test "${DOMAIN}" "${HOST}/health" 'OK' 'Health'
     _smoke_test "${DOMAIN}" "${HOST}/404.html" 'Four-Oh-Four' '404 Direct'
     _smoke_test "${DOMAIN}" "${HOST}/woofwoof/" 'Sorry' '404 Redirected'
